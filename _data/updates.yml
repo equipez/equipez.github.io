@@ -1,9 +1,10 @@
 # Add new entries at the top so that the newest updates appear first.
-- date: "2026-12-09"
+- date: "2026-11-26"
   type: "Manuscript on GitHub"
   title: "Uniform High Probability Convergence Rates of the Randomized Coordinate Descent Method"
   authors: "HUANG Cunxin, JIANG Zao, and ZHANG Zaikun"
   url: "https://github.com/Gradvu/kolmogorov_inequality_public"
+  note: "The original project repository was initialized on April 2, 2023."
 
 - date: "2026-10-27"
   type: "New preprint"

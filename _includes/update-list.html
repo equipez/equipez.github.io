@@ -6,6 +6,7 @@ This file determines the HTML styles of updates in _data/updates.yml file.
     <li>
       <strong>{{ update.date | date: "%b %-d, %Y" }} · {{ update.type }}</strong>
       — <a href="{{ update.url }}">“{{ update.title }}”</a>{% if update.authors %}, by {{ update.authors }}{% endif %}.
+      {% if update.note %}{{ update.note | escape }}{% endif %}
     </li>
   {% endfor %}
 </ul>
