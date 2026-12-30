@@ -36,7 +36,7 @@ The detailed schedule is as follows. It may be adjusted based on the actual situ
 | 14          | December 8, 2026   | JIANG Zao, LIN Chengqing |
 | 15          | December 15, 2026  | CHEN Yu, ZHU Huatao      |
 | 16          | December 22, 2026  | LI Haitian, HUANG Cunxin |
-| 17          | December 29, 2026  | JIANG Zao, LIN Chengqing |
-| 18          | January 5, 2027    | CHEN Yu, ZHU Huatao      |
-| 19          | January 13, 2027 (Wed.) | LI Haitian, HUANG Cunxin |
+| 17          | December 29, 2026  | CHEN Yu, ZHU Huatao      |
+| 18          | January 5, 2027    | LI Haitian, HUANG Cunxin |
+| 19          | January 13, 2027 (Wed.) | JIANG Zao, LIN Chengqing |
 | 20          | January 20, 2027 (Wed.) | CHEN Yu, ZHU Huatao      |
