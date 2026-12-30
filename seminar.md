@@ -1,8 +1,9 @@
 # Seminar (讨论班)
 
 - Semester: Autumn 2026
-- Time: 13:00–17:00, usually on Tuesdays
-- Venue: Room 721, Math Building
+- Time and venue:
+  - **January 13 and 20, 2027 (Wednesdays)** — 08:00–12:00, Room 403, Math Building
+  - Earlier sessions — 13:00–17:00, usually on Tuesdays, Room 721, Math Building
 - Coordinator: ZHU Huatao and JIANG Zao
 - [Rules on Seminars](/rules-and-guidelines#rules-on-seminars)
 
