@@ -2,7 +2,7 @@
 
 - Semester: Autumn 2026
 - Time and venue:
-  - **January 13 and 20, 2027 (Wednesdays)** — 08:00–12:00, Room 403, Math Building
+  - **January 13, 20, and 27, 2027 (Wednesdays)** — 08:00–12:00, Room 403, Math Building
   - Earlier sessions — 13:00–17:00, usually on Tuesdays, Room 721, Math Building
 - Coordinator: ZHU Huatao and JIANG Zao
 - [Rules on Seminars](/rules-and-guidelines#rules-on-seminars)
@@ -41,3 +41,4 @@ The detailed schedule is as follows. It may be adjusted based on the actual situ
 | 18          | January 5, 2027    | LI Haitian, HUANG Cunxin |
 | 19          | January 13, 2027 (Wed.) | JIANG Zao, LIN Chengqing |
 | 20          | January 20, 2027 (Wed.) | CHEN Yu, ZHU Huatao      |
+| 21          | January 27, 2027 (Wed.) | LI Haitian, HUANG Cunxin |
